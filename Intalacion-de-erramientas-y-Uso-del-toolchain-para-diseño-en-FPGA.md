@@ -1,4 +1,4 @@
-Intalacion de erramientas y Uso del toolchain para diseño en FPGA
+
 ### Plantilla para proyectos 
 
 <img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/10d57b09-8748-4bd5-8d21-85b0a748183e" />
